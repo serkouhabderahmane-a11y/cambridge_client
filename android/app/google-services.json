@@ -1,0 +1,206 @@
+{
+  "project_info": {
+    "project_number": "30068143582",
+    "project_id": "canbridge-f6f21",
+    "storage_bucket": "canbridge-f6f21.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30068143582:android:4a628da3f31bf175bc994f",
+        "android_client_info": {
+          "package_name": "com.devarch.canbridge_clean"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "30068143582-senugmgvcrc5i6og4oljrbg1kfc96a4e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8XyVb1McAh3hUgTTSJh6OoAux3npOSFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "30068143582-senugmgvcrc5i6og4oljrbg1kfc96a4e.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "30068143582-868uqv2bmms1ll5hk793321dqmh8p6d6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.devarch.canbridge"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30068143582:android:bfb18195554c430cbc994f",
+        "android_client_info": {
+          "package_name": "com.devarch.canbridge_seller"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "30068143582-cb3bkgpd4bc1ev4e1rpbb4u9aa1kmru8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.devarch.canbridge_seller",
+            "certificate_hash": "bdd5249a8caa90ede78970fef5a6283b5b0d2a82"
+          }
+        },
+        {
+          "client_id": "30068143582-heskvtcbtm0n830j80j2gs02l90v5bhc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.devarch.canbridge_seller",
+            "certificate_hash": "0145c66b005c9afb6db30e4af705177c11a89507"
+          }
+        },
+        {
+          "client_id": "30068143582-senugmgvcrc5i6og4oljrbg1kfc96a4e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8XyVb1McAh3hUgTTSJh6OoAux3npOSFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "30068143582-senugmgvcrc5i6og4oljrbg1kfc96a4e.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "30068143582-868uqv2bmms1ll5hk793321dqmh8p6d6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.devarch.canbridge"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30068143582:android:5ebc08b1ddd5b027bc994f",
+        "android_client_info": {
+          "package_name": "com.devarchdigital.canbridge_seller"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "30068143582-senugmgvcrc5i6og4oljrbg1kfc96a4e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8XyVb1McAh3hUgTTSJh6OoAux3npOSFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "30068143582-senugmgvcrc5i6og4oljrbg1kfc96a4e.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "30068143582-868uqv2bmms1ll5hk793321dqmh8p6d6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.devarch.canbridge"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30068143582:android:ae27eb8a41b4f5dcbc994f",
+        "android_client_info": {
+          "package_name": "com.example.canbridge"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "30068143582-senugmgvcrc5i6og4oljrbg1kfc96a4e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8XyVb1McAh3hUgTTSJh6OoAux3npOSFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "30068143582-senugmgvcrc5i6og4oljrbg1kfc96a4e.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "30068143582-868uqv2bmms1ll5hk793321dqmh8p6d6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.devarch.canbridge"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30068143582:android:bd2db6e77187873dbc994f",
+        "android_client_info": {
+          "package_name": "com.example.canbridge_seller_clean"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "30068143582-senugmgvcrc5i6og4oljrbg1kfc96a4e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8XyVb1McAh3hUgTTSJh6OoAux3npOSFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "30068143582-senugmgvcrc5i6og4oljrbg1kfc96a4e.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "30068143582-868uqv2bmms1ll5hk793321dqmh8p6d6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.devarch.canbridge"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
